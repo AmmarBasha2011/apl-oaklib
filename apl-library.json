@@ -3,7 +3,7 @@
  "package": "oaklib",
  "version": "1.0.0",
  "title": "مكتبة oaklib للغة APL",
- "description": "مكتبة oaklib للغة APL. كلمات عربية للغة APL تلف حزمة oaklib.",
+ "description": "الوصول إلى الأنطولوجيات عبر واجهات متعددة بأسماء عربية: التحويل بين الصيغ والاستعلام.",
  "entry": "oaklib_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
